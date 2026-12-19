@@ -1,0 +1,19 @@
+# SEP-1 Stellar information file for TBC Token
+# Publish at https://stellartbc.pages.dev/.well-known/stellar.toml
+
+VERSION = "2.7.0"
+NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
+
+[DOCUMENTATION]
+ORG_NAME = "TBC Token"
+ORG_URL = "https://stellartbc.pages.dev/"
+ORG_LOGO = "https://stellartbc.pages.dev/assets/tbc-logo.png"
+ORG_DESCRIPTION = "TBC Token is a digital asset issued on the Stellar network. This website publishes public project information and token identification details."
+
+[[CURRENCIES]]
+code = "TBC"
+issuer = "GDLOKMEMHMGBT5EOZ6S6AWRK452A24YYH5S5XDADJEN5F3VKRLHHGTBC"
+name = "TBC Token"
+desc = "TBC is a digital asset issued on the Stellar public network. It is identified by the TBC asset code together with the issuer account address published in this file. TBC may be viewable, held, or transferred using compatible Stellar wallets and services that support the asset, subject to Stellar protocol rules and the issuer account's on-chain authorization settings. This metadata does not represent a claim that TBC is backed by reserves, redeemable for another asset, listed on any exchange, or guaranteed to have a particular supply, price, liquidity, or future value. Users should independently verify the asset code, issuer address, account permissions, and any applicable project terms before interacting with the asset."
+image = "https://stellartbc.pages.dev/assets/tbc-logo.png"
+display_decimals = 7
