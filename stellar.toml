@@ -1,5 +1,3 @@
-# SEP-1 Stellar information file for TBC Token
-# Publish at https://stellartbc.pages.dev/.well-known/stellar.toml
 
 VERSION = "2.7.0"
 NETWORK_PASSPHRASE = "Public Global Stellar Network ; September 2015"
